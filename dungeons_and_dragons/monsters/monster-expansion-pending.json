@@ -1,5 +1,5 @@
 {
-  "remaining": 1250,
+  "remaining": 1079,
   "jobs": [
     {
       "slug": "drow-arachnomancer",
@@ -7,14 +7,6 @@
       "entityIds": [
         "mpmm:monster:drow-arachnomancer",
         "mtof:monster:drow-arachnomancer"
-      ],
-      "priority": 2
-    },
-    {
-      "slug": "drow-gunslinger",
-      "name": "Drow Gunslinger",
-      "entityIds": [
-        "wdh:monster:drow-gunslinger"
       ],
       "priority": 2
     },
@@ -55,14 +47,6 @@
       "priority": 2
     },
     {
-      "slug": "drow-spore-servant",
-      "name": "Drow Spore Servant",
-      "entityIds": [
-        "oota:monster:drow-spore-servant"
-      ],
-      "priority": 2
-    },
-    {
       "slug": "drowned-ascetic",
       "name": "Drowned Ascetic",
       "entityIds": [
@@ -95,14 +79,6 @@
       "priority": 2
     },
     {
-      "slug": "duergar-darkhaft",
-      "name": "Duergar Darkhaft",
-      "entityIds": [
-        "oota:monster:duergar-darkhaft"
-      ],
-      "priority": 2
-    },
-    {
       "slug": "duergar-despot",
       "name": "Duergar Despot",
       "entityIds": [
@@ -112,104 +88,10 @@
       "priority": 2
     },
     {
-      "slug": "duergar-hammerer",
-      "name": "Duergar Hammerer",
-      "entityIds": [
-        "idrotf:monster:duergar-hammerer",
-        "mpmm:monster:duergar-hammerer",
-        "mtof:monster:duergar-hammerer"
-      ],
-      "priority": 2
-    },
-    {
-      "slug": "duergar-kavalrachni",
-      "name": "Duergar Kavalrachni",
-      "entityIds": [
-        "mpmm:monster:duergar-kavalrachni",
-        "mtof:monster:duergar-kavalrachni",
-        "oota:monster:duergar-kavalrachni"
-      ],
-      "priority": 2
-    },
-    {
       "slug": "duergar-keeper-of-the-flame",
       "name": "Duergar Keeper of the Flame",
       "entityIds": [
         "oota:monster:duergar-keeper-of-the-flame"
-      ],
-      "priority": 2
-    },
-    {
-      "slug": "duergar-mind-master",
-      "name": "Duergar Mind Master",
-      "entityIds": [
-        "idrotf:monster:duergar-mind-master",
-        "mpmm:monster:duergar-mind-master",
-        "mtof:monster:duergar-mind-master"
-      ],
-      "priority": 2
-    },
-    {
-      "slug": "duergar-screamer",
-      "name": "Duergar Screamer",
-      "entityIds": [
-        "mpmm:monster:duergar-screamer",
-        "mtof:monster:duergar-screamer"
-      ],
-      "priority": 2
-    },
-    {
-      "slug": "duergar-soulblade",
-      "name": "Duergar Soulblade",
-      "entityIds": [
-        "mpmm:monster:duergar-soulblade",
-        "mtof:monster:duergar-soulblade",
-        "oota:monster:duergar-soulblade"
-      ],
-      "priority": 2
-    },
-    {
-      "slug": "duergar-spore-servant",
-      "name": "Duergar Spore Servant",
-      "entityIds": [
-        "oota:monster:duergar-spore-servant"
-      ],
-      "priority": 2
-    },
-    {
-      "slug": "duergar-spy",
-      "name": "Duergar Spy",
-      "entityIds": [
-        "tftyp:monster:duergar-spy"
-      ],
-      "priority": 2
-    },
-    {
-      "slug": "duergar-stone-guard",
-      "name": "Duergar Stone Guard",
-      "entityIds": [
-        "mpmm:monster:duergar-stone-guard",
-        "mtof:monster:duergar-stone-guard",
-        "oota:monster:duergar-stone-guard"
-      ],
-      "priority": 2
-    },
-    {
-      "slug": "duergar-warlord",
-      "name": "Duergar Warlord",
-      "entityIds": [
-        "mpmm:monster:duergar-warlord",
-        "mtof:monster:duergar-warlord"
-      ],
-      "priority": 2
-    },
-    {
-      "slug": "duergar-xarrorn",
-      "name": "Duergar Xarrorn",
-      "entityIds": [
-        "mpmm:monster:duergar-xarrorn",
-        "mtof:monster:duergar-xarrorn",
-        "oota:monster:duergar-xarrorn"
       ],
       "priority": 2
     },
@@ -278,14 +160,6 @@
       "priority": 2
     },
     {
-      "slug": "dwarf-skeleton",
-      "name": "Dwarf Skeleton",
-      "entityIds": [
-        "pabtso:monster:dwarf-skeleton"
-      ],
-      "priority": 2
-    },
-    {
       "slug": "dybbuk",
       "name": "Dybbuk",
       "entityIds": [
@@ -304,19 +178,9 @@
     },
     {
       "slug": "dzaan-s-simulacrum",
-      "name": "Dzaan\u2019s Simulacrum",
+      "name": "Dzaan’s Simulacrum",
       "entityIds": [
         "idrotf:monster:dzaan-s-simulacrum"
-      ],
-      "priority": 2
-    },
-    {
-      "slug": "earth-elemental-myrmidon",
-      "name": "Earth Elemental Myrmidon",
-      "entityIds": [
-        "mpmm:monster:earth-elemental-myrmidon",
-        "mtof:monster:earth-elemental-myrmidon",
-        "pota:monster:earth-elemental-myrmidon"
       ],
       "priority": 2
     },
@@ -341,14 +205,6 @@
       "name": "Ebonclaw",
       "entityIds": [
         "sato:monster:ebonclaw"
-      ],
-      "priority": 2
-    },
-    {
-      "slug": "echo-of-demogorgon",
-      "name": "Echo of Demogorgon",
-      "entityIds": [
-        "bgg:monster:echo-of-demogorgon"
       ],
       "priority": 2
     },
@@ -459,14 +315,6 @@
       "priority": 2
     },
     {
-      "slug": "elder-cave-troll",
-      "name": "Elder Cave Troll",
-      "entityIds": [
-        "myth:monster:elder-cave-troll"
-      ],
-      "priority": 2
-    },
-    {
       "slug": "elder-kappa",
       "name": "Elder Kappa",
       "entityIds": [
@@ -542,30 +390,6 @@
       "priority": 2
     },
     {
-      "slug": "emberhorn-minotaur",
-      "name": "Emberhorn Minotaur",
-      "entityIds": [
-        "pota:monster:emberhorn-minotaur"
-      ],
-      "priority": 2
-    },
-    {
-      "slug": "emerald-dragon-wyrmling",
-      "name": "Emerald Dragon Wyrmling",
-      "entityIds": [
-        "ftod:monster:emerald-dragon-wyrmling"
-      ],
-      "priority": 2
-    },
-    {
-      "slug": "emerald-enclave-scout",
-      "name": "Emerald Enclave Scout",
-      "entityIds": [
-        "oota:monster:emerald-enclave-scout"
-      ],
-      "priority": 2
-    },
-    {
       "slug": "encephalon-cluster",
       "name": "Encephalon Cluster",
       "entityIds": [
@@ -631,26 +455,10 @@
       "priority": 2
     },
     {
-      "slug": "eternal-elk",
-      "name": "Eternal Elk",
-      "entityIds": [
-        "rotss-cb:monster:eternal-elk"
-      ],
-      "priority": 2
-    },
-    {
       "slug": "eternal-flame-guardian",
       "name": "Eternal Flame Guardian",
       "entityIds": [
         "pota:monster:eternal-flame-guardian"
-      ],
-      "priority": 2
-    },
-    {
-      "slug": "eternal-flame-priest",
-      "name": "Eternal Flame Priest",
-      "entityIds": [
-        "pota:monster:eternal-flame-priest"
       ],
       "priority": 2
     },
@@ -675,22 +483,6 @@
       "name": "Eurynomos",
       "entityIds": [
         "myth:monster:eurynomos"
-      ],
-      "priority": 2
-    },
-    {
-      "slug": "everlasting-goat",
-      "name": "Everlasting Goat",
-      "entityIds": [
-        "rotss-cb:monster:everlasting-goat"
-      ],
-      "priority": 2
-    },
-    {
-      "slug": "evil-mage",
-      "name": "Evil Mage",
-      "entityIds": [
-        "lmop:monster:evil-mage"
       ],
       "priority": 2
     },
@@ -786,14 +578,6 @@
       "priority": 2
     },
     {
-      "slug": "feathergale-knight",
-      "name": "Feathergale Knight",
-      "entityIds": [
-        "pota:monster:feathergale-knight"
-      ],
-      "priority": 2
-    },
-    {
       "slug": "feeder",
       "name": "Feeder",
       "entityIds": [
@@ -853,14 +637,6 @@
       "priority": 2
     },
     {
-      "slug": "feral-wolf",
-      "name": "Feral Wolf",
-      "entityIds": [
-        "myth:monster:feral-wolf"
-      ],
-      "priority": 2
-    },
-    {
       "slug": "fey-spirit",
       "name": "Fey Spirit",
       "entityIds": [
@@ -885,14 +661,6 @@
       "priority": 2
     },
     {
-      "slug": "fiendish-flesh-golem",
-      "name": "Fiendish Flesh Golem",
-      "entityIds": [
-        "bgdia:monster:fiendish-flesh-golem"
-      ],
-      "priority": 2
-    },
-    {
       "slug": "fiendish-spirit",
       "name": "Fiendish Spirit",
       "entityIds": [
@@ -913,16 +681,6 @@
       "name": "Firbolg Wanderer",
       "entityIds": [
         "bgg:monster:firbolg-wanderer"
-      ],
-      "priority": 2
-    },
-    {
-      "slug": "fire-elemental-myrmidon",
-      "name": "Fire Elemental Myrmidon",
-      "entityIds": [
-        "mpmm:monster:fire-elemental-myrmidon",
-        "mtof:monster:fire-elemental-myrmidon",
-        "pota:monster:fire-elemental-myrmidon"
       ],
       "priority": 2
     },
@@ -1111,26 +869,10 @@
       "priority": 2
     },
     {
-      "slug": "forest-cat",
-      "name": "Forest Cat",
-      "entityIds": [
-        "rotss-cb:monster:forest-cat"
-      ],
-      "priority": 2
-    },
-    {
       "slug": "forest-strider",
       "name": "Forest Strider",
       "entityIds": [
         "rotss-cb:monster:forest-strider"
-      ],
-      "priority": 2
-    },
-    {
-      "slug": "forest-troll",
-      "name": "Forest Troll",
-      "entityIds": [
-        "myth:monster:forest-troll"
       ],
       "priority": 2
     },
@@ -1286,7 +1028,7 @@
     },
     {
       "slug": "gaddugg-s-siblings",
-      "name": "Gaddugg\u2019s Siblings",
+      "name": "Gaddugg’s Siblings",
       "entityIds": [
         "sod:monster:gaddugg-s-siblings"
       ],
@@ -1505,14 +1247,6 @@
       "priority": 2
     },
     {
-      "slug": "giant-cave-lizard",
-      "name": "Giant Cave Lizard",
-      "entityIds": [
-        "tftyp:monster:giant-cave-lizard"
-      ],
-      "priority": 2
-    },
-    {
       "slug": "giant-coral-snake",
       "name": "Giant Coral Snake",
       "entityIds": [
@@ -1593,14 +1327,6 @@
       "priority": 2
     },
     {
-      "slug": "giant-riding-lizard",
-      "name": "Giant Riding Lizard",
-      "entityIds": [
-        "oota:monster:giant-riding-lizard"
-      ],
-      "priority": 2
-    },
-    {
       "slug": "giant-scarab",
       "name": "Giant Scarab",
       "entityIds": [
@@ -1655,14 +1381,6 @@
         "mpmm:monster:giant-strider",
         "toa:monster:giant-strider",
         "vgtm:monster:giant-strider"
-      ],
-      "priority": 2
-    },
-    {
-      "slug": "giant-subterranean-lizard",
-      "name": "Giant Subterranean Lizard",
-      "entityIds": [
-        "tftyp:monster:giant-subterranean-lizard"
       ],
       "priority": 2
     },
@@ -1766,14 +1484,6 @@
       "priority": 2
     },
     {
-      "slug": "githyanki-buccaneer",
-      "name": "Githyanki Buccaneer",
-      "entityIds": [
-        "bam:monster:githyanki-buccaneer"
-      ],
-      "priority": 2
-    },
-    {
       "slug": "githyanki-gish",
       "name": "Githyanki Gish",
       "entityIds": [
@@ -1788,14 +1498,6 @@
       "entityIds": [
         "mpmm:monster:githyanki-kithrak",
         "mtof:monster:githyanki-kithrak"
-      ],
-      "priority": 2
-    },
-    {
-      "slug": "githyanki-star-seer",
-      "name": "Githyanki Star Seer",
-      "entityIds": [
-        "bam:monster:githyanki-star-seer"
       ],
       "priority": 2
     },
@@ -1875,24 +1577,6 @@
       "priority": 2
     },
     {
-      "slug": "gnoll-flesh-gnawer",
-      "name": "Gnoll Flesh Gnawer",
-      "entityIds": [
-        "mpmm:monster:gnoll-flesh-gnawer",
-        "vgtm:monster:gnoll-flesh-gnawer"
-      ],
-      "priority": 2
-    },
-    {
-      "slug": "gnoll-hunter",
-      "name": "Gnoll Hunter",
-      "entityIds": [
-        "mpmm:monster:gnoll-hunter",
-        "vgtm:monster:gnoll-hunter"
-      ],
-      "priority": 2
-    },
-    {
       "slug": "gnoll-vampire",
       "name": "Gnoll Vampire",
       "entityIds": [
@@ -1926,34 +1610,10 @@
       "priority": 2
     },
     {
-      "slug": "goat-knight-steed",
-      "name": "Goat-Knight Steed",
-      "entityIds": [
-        "tdcs:monster:goat-knight-steed"
-      ],
-      "priority": 2
-    },
-    {
       "slug": "goblin",
       "name": "Goblin",
       "entityIds": [
         "lmop:monster:goblin"
-      ],
-      "priority": 2
-    },
-    {
-      "slug": "goblin-psi-brawler",
-      "name": "Goblin Psi Brawler",
-      "entityIds": [
-        "pabtso:monster:goblin-psi-brawler"
-      ],
-      "priority": 2
-    },
-    {
-      "slug": "goblin-psi-commander",
-      "name": "Goblin Psi Commander",
-      "entityIds": [
-        "pabtso:monster:goblin-psi-commander"
       ],
       "priority": 2
     },
@@ -2018,14 +1678,6 @@
       "name": "Goliath Warrior",
       "entityIds": [
         "idrotf:monster:goliath-warrior"
-      ],
-      "priority": 2
-    },
-    {
-      "slug": "goliath-werebear",
-      "name": "Goliath Werebear",
-      "entityIds": [
-        "idrotf:monster:goliath-werebear"
       ],
       "priority": 2
     },
@@ -2121,28 +1773,12 @@
       "priority": 2
     },
     {
-      "slug": "greater-zombie",
-      "name": "Greater Zombie",
-      "entityIds": [
-        "tftyp:monster:greater-zombie"
-      ],
-      "priority": 2
-    },
-    {
       "slug": "green-abishai",
       "name": "Green Abishai",
       "entityIds": [
         "mpmm:monster:green-abishai",
         "mtof:monster:green-abishai",
         "veor:monster:green-abishai"
-      ],
-      "priority": 2
-    },
-    {
-      "slug": "grell-psychic",
-      "name": "Grell Psychic",
-      "entityIds": [
-        "pabtso:monster:grell-psychic"
       ],
       "priority": 2
     },
@@ -2179,14 +1815,6 @@
       "priority": 2
     },
     {
-      "slug": "griffon-cavalry-rider",
-      "name": "Griffon Cavalry Rider",
-      "entityIds": [
-        "wdh:monster:griffon-cavalry-rider"
-      ],
-      "priority": 2
-    },
-    {
       "slug": "grim-champion-of-bloodshed",
       "name": "Grim Champion of Bloodshed",
       "entityIds": [
@@ -2207,24 +1835,6 @@
       "name": "Grim Champion of Pestilence",
       "entityIds": [
         "bomt:monster:grim-champion-of-pestilence"
-      ],
-      "priority": 2
-    },
-    {
-      "slug": "grimnir-forest-wolf",
-      "name": "Grimnir Forest Wolf",
-      "entityIds": [
-        "rotss-cb:monster:grimnir-forest-wolf",
-        "rotss-pg:monster:grimnir-forest-wolf"
-      ],
-      "priority": 2
-    },
-    {
-      "slug": "grimnir-frost-wolf",
-      "name": "Grimnir Frost Wolf",
-      "entityIds": [
-        "rotss-cb:monster:grimnir-frost-wolf",
-        "rotss-pg:monster:grimnir-frost-wolf"
       ],
       "priority": 2
     },
@@ -2472,22 +2082,6 @@
       "priority": 2
     },
     {
-      "slug": "harpy-matriarch",
-      "name": "Harpy Matriarch",
-      "entityIds": [
-        "gos:monster:harpy-matriarch"
-      ],
-      "priority": 2
-    },
-    {
-      "slug": "harrow-hawk",
-      "name": "Harrow Hawk",
-      "entityIds": [
-        "bomt:monster:harrow-hawk"
-      ],
-      "priority": 2
-    },
-    {
       "slug": "harrow-hound",
       "name": "Harrow Hound",
       "entityIds": [
@@ -2642,22 +2236,6 @@
       "priority": 2
     },
     {
-      "slug": "hill-giant-sergeant",
-      "name": "Hill Giant Sergeant",
-      "entityIds": [
-        "tftyp:monster:hill-giant-sergeant"
-      ],
-      "priority": 2
-    },
-    {
-      "slug": "hill-giant-subchief",
-      "name": "Hill Giant Subchief",
-      "entityIds": [
-        "tftyp:monster:hill-giant-subchief"
-      ],
-      "priority": 2
-    },
-    {
       "slug": "hippalectryon",
       "name": "Hippalectryon",
       "entityIds": [
@@ -2682,26 +2260,10 @@
       "priority": 2
     },
     {
-      "slug": "hippogriff-cub",
-      "name": "Hippogriff Cub",
-      "entityIds": [
-        "myth:monster:hippogriff-cub"
-      ],
-      "priority": 2
-    },
-    {
       "slug": "hlam",
       "name": "Hlam",
       "entityIds": [
         "wdh:monster:hlam"
-      ],
-      "priority": 2
-    },
-    {
-      "slug": "hoard-mimic",
-      "name": "Hoard Mimic",
-      "entityIds": [
-        "ftod:monster:hoard-mimic"
       ],
       "priority": 2
     },
@@ -2718,24 +2280,6 @@
       "name": "Hobgoblin",
       "entityIds": [
         "lmop:monster:hobgoblin"
-      ],
-      "priority": 2
-    },
-    {
-      "slug": "hobgoblin-devastator",
-      "name": "Hobgoblin Devastator",
-      "entityIds": [
-        "mpmm:monster:hobgoblin-devastator",
-        "vgtm:monster:hobgoblin-devastator"
-      ],
-      "priority": 2
-    },
-    {
-      "slug": "hobgoblin-iron-shadow",
-      "name": "Hobgoblin Iron Shadow",
-      "entityIds": [
-        "mpmm:monster:hobgoblin-iron-shadow",
-        "vgtm:monster:hobgoblin-iron-shadow"
       ],
       "priority": 2
     },
@@ -2760,23 +2304,6 @@
       "name": "Hollyphant",
       "entityIds": [
         "bgdia:monster:hollyphant"
-      ],
-      "priority": 2
-    },
-    {
-      "slug": "homunculus-servant",
-      "name": "Homunculus Servant",
-      "entityIds": [
-        "erlw:monster:homunculus-servant",
-        "tcoe:monster:homunculus-servant"
-      ],
-      "priority": 2
-    },
-    {
-      "slug": "hook-horror-spore-servant",
-      "name": "Hook Horror Spore Servant",
-      "entityIds": [
-        "oota:monster:hook-horror-spore-servant"
       ],
       "priority": 2
     },
@@ -2830,14 +2357,6 @@
       "priority": 2
     },
     {
-      "slug": "howling-hatred-priest",
-      "name": "Howling Hatred Priest",
-      "entityIds": [
-        "pota:monster:howling-hatred-priest"
-      ],
-      "priority": 2
-    },
-    {
       "slug": "hrabbaz",
       "name": "Hrabbaz",
       "entityIds": [
@@ -2854,14 +2373,6 @@
       "priority": 2
     },
     {
-      "slug": "huge-giant-crab",
-      "name": "Huge Giant Crab",
-      "entityIds": [
-        "tftyp:monster:huge-giant-crab"
-      ],
-      "priority": 2
-    },
-    {
       "slug": "huldra",
       "name": "Huldra",
       "entityIds": [
@@ -2874,14 +2385,6 @@
       "name": "Hulgaz",
       "entityIds": [
         "bomt:monster:hulgaz"
-      ],
-      "priority": 2
-    },
-    {
-      "slug": "hulking-crab",
-      "name": "Hulking Crab",
-      "entityIds": [
-        "skt:monster:hulking-crab"
       ],
       "priority": 2
     },
@@ -2985,14 +2488,6 @@
       "priority": 2
     },
     {
-      "slug": "ice-troll",
-      "name": "Ice Troll",
-      "entityIds": [
-        "idrotf:monster:ice-troll"
-      ],
-      "priority": 2
-    },
-    {
       "slug": "icewind-kobold",
       "name": "Icewind Kobold",
       "entityIds": [
@@ -3062,14 +2557,6 @@
       "name": "Incomplete Dragon Skeleton",
       "entityIds": [
         "sotdq:monster:incomplete-dragon-skeleton"
-      ],
-      "priority": 2
-    },
-    {
-      "slug": "infant-hook-horror",
-      "name": "Infant Hook Horror",
-      "entityIds": [
-        "oota:monster:infant-hook-horror"
       ],
       "priority": 2
     },
@@ -3155,14 +2642,6 @@
       "priority": 2
     },
     {
-      "slug": "intelligent-black-pudding",
-      "name": "Intelligent Black Pudding",
-      "entityIds": [
-        "oota:monster:intelligent-black-pudding"
-      ],
-      "priority": 2
-    },
-    {
       "slug": "invisible-corpse-swallower",
       "name": "Invisible Corpse Swallower",
       "entityIds": [
@@ -3215,14 +2694,6 @@
       "name": "Ironscale Hydra",
       "entityIds": [
         "mot:monster:ironscale-hydra"
-      ],
-      "priority": 2
-    },
-    {
-      "slug": "ironthrall-commoner",
-      "name": "Ironthrall Commoner",
-      "entityIds": [
-        "rotss-cb:monster:ironthrall-commoner"
       ],
       "priority": 2
     },
@@ -3477,26 +2948,10 @@
       "priority": 2
     },
     {
-      "slug": "juvenile-hook-horror",
-      "name": "Juvenile Hook Horror",
-      "entityIds": [
-        "oota:monster:juvenile-hook-horror"
-      ],
-      "priority": 2
-    },
-    {
       "slug": "juvenile-kraken",
       "name": "Juvenile Kraken",
       "entityIds": [
         "gos:monster:juvenile-kraken"
-      ],
-      "priority": 2
-    },
-    {
-      "slug": "juvenile-mimic",
-      "name": "Juvenile Mimic",
-      "entityIds": [
-        "tcoe:monster:juvenile-mimic"
       ],
       "priority": 2
     },
@@ -3758,35 +3213,6 @@
       "priority": 2
     },
     {
-      "slug": "kobold-dragonshield",
-      "name": "Kobold Dragonshield",
-      "entityIds": [
-        "mpmm:monster:kobold-dragonshield",
-        "vgtm:monster:kobold-dragonshield"
-      ],
-      "priority": 2
-    },
-    {
-      "slug": "kobold-inventor",
-      "name": "Kobold Inventor",
-      "entityIds": [
-        "mpmm:monster:kobold-inventor",
-        "toa:monster:kobold-inventor",
-        "vgtm:monster:kobold-inventor"
-      ],
-      "priority": 2
-    },
-    {
-      "slug": "kobold-scale-sorcerer",
-      "name": "Kobold Scale Sorcerer",
-      "entityIds": [
-        "mpmm:monster:kobold-scale-sorcerer",
-        "toa:monster:kobold-scale-sorcerer",
-        "vgtm:monster:kobold-scale-sorcerer"
-      ],
-      "priority": 2
-    },
-    {
       "slug": "kobold-vampire-spawn",
       "name": "Kobold Vampire Spawn",
       "entityIds": [
@@ -3865,7 +3291,7 @@
     },
     {
       "slug": "k-tulah",
-      "name": "K\u2019Tulah",
+      "name": "K’Tulah",
       "entityIds": [
         "cm:monster:k-tulah"
       ],
@@ -3873,7 +3299,7 @@
     },
     {
       "slug": "la-dame-aux-gla-euls",
-      "name": "La Dame aux Gla\u00efeuls",
+      "name": "La Dame aux Glaïeuls",
       "entityIds": [
         "myth:monster:la-dame-aux-glaieuls"
       ],
@@ -4084,14 +3510,6 @@
       "priority": 2
     },
     {
-      "slug": "lightning-specter",
-      "name": "Lightning Specter",
-      "entityIds": [
-        "pota:monster:lightning-specter"
-      ],
-      "priority": 2
-    },
-    {
       "slug": "lilith-of-the-mask-of-opals",
       "name": "Lilith of the Mask of Opals",
       "entityIds": [
@@ -4133,7 +3551,7 @@
     },
     {
       "slug": "living-bigby-s-hand",
-      "name": "Living Bigby\u2019s Hand",
+      "name": "Living Bigby’s Hand",
       "entityIds": [
         "idrotf:monster:living-bigby-s-hand"
       ],
@@ -4204,40 +3622,8 @@
       "priority": 2
     },
     {
-      "slug": "lizardfolk-commoner",
-      "name": "Lizardfolk Commoner",
-      "entityIds": [
-        "gos:monster:lizardfolk-commoner"
-      ],
-      "priority": 2
-    },
-    {
-      "slug": "lizardfolk-render",
-      "name": "Lizardfolk Render",
-      "entityIds": [
-        "gos:monster:lizardfolk-render"
-      ],
-      "priority": 2
-    },
-    {
-      "slug": "lizardfolk-scaleshield",
-      "name": "Lizardfolk Scaleshield",
-      "entityIds": [
-        "gos:monster:lizardfolk-scaleshield"
-      ],
-      "priority": 2
-    },
-    {
-      "slug": "lizardfolk-subchief",
-      "name": "Lizardfolk Subchief",
-      "entityIds": [
-        "gos:monster:lizardfolk-subchief"
-      ],
-      "priority": 2
-    },
-    {
       "slug": "lj-s-lfar-dawnbringer",
-      "name": "Lj\u00f3s\u00e1lfar Dawnbringer",
+      "name": "Ljósálfar Dawnbringer",
       "entityIds": [
         "myth:monster:ljosalfar-dawnbringer"
       ],
@@ -4245,7 +3631,7 @@
     },
     {
       "slug": "lj-s-lfar-enchanter",
-      "name": "Lj\u00f3s\u00e1lfar Enchanter",
+      "name": "Ljósálfar Enchanter",
       "entityIds": [
         "myth:monster:ljosalfar-enchanter"
       ],
@@ -4253,7 +3639,7 @@
     },
     {
       "slug": "lj-s-lfar-guardian",
-      "name": "Lj\u00f3s\u00e1lfar Guardian",
+      "name": "Ljósálfar Guardian",
       "entityIds": [
         "myth:monster:ljosalfar-guardian"
       ],
@@ -4261,7 +3647,7 @@
     },
     {
       "slug": "lj-s-lfar-lightwarden",
-      "name": "Lj\u00f3s\u00e1lfar Lightwarden",
+      "name": "Ljósálfar Lightwarden",
       "entityIds": [
         "myth:monster:ljosalfar-lightwarden"
       ],
@@ -4269,7 +3655,7 @@
     },
     {
       "slug": "lj-s-lfar-lightweaver",
-      "name": "Lj\u00f3s\u00e1lfar Lightweaver",
+      "name": "Ljósálfar Lightweaver",
       "entityIds": [
         "myth:monster:ljosalfar-lightweaver"
       ],
@@ -4338,22 +3724,6 @@
       "entityIds": [
         "sotdq:monster:lord-soth",
         "veor:monster:lord-soth"
-      ],
-      "priority": 2
-    },
-    {
-      "slug": "lords-alliance-guard",
-      "name": "Lords\u2019 Alliance Guard",
-      "entityIds": [
-        "oota:monster:lords-alliance-guard"
-      ],
-      "priority": 2
-    },
-    {
-      "slug": "lords-alliance-spy",
-      "name": "Lords\u2019 Alliance Spy",
-      "entityIds": [
-        "oota:monster:lords-alliance-spy"
       ],
       "priority": 2
     },
@@ -4431,14 +3801,6 @@
       "priority": 2
     },
     {
-      "slug": "lunar-dragon-wyrmling",
-      "name": "Lunar Dragon Wyrmling",
-      "entityIds": [
-        "bam:monster:lunar-dragon-wyrmling"
-      ],
-      "priority": 2
-    },
-    {
       "slug": "luta-goddess-of-will",
       "name": "Luta, Goddess of Will",
       "entityIds": [
@@ -4495,14 +3857,6 @@
       "priority": 2
     },
     {
-      "slug": "mage-of-usamigaras",
-      "name": "Mage of Usamigaras",
-      "entityIds": [
-        "qftis:monster:mage-of-usamigaras"
-      ],
-      "priority": 2
-    },
-    {
       "slug": "magewright",
       "name": "Magewright",
       "entityIds": [
@@ -4539,14 +3893,6 @@
       "name": "Mahadi the Rakshasa",
       "entityIds": [
         "bgdia:monster:mahadi-the-rakshasa"
-      ],
-      "priority": 2
-    },
-    {
-      "slug": "majestic-hippogriff",
-      "name": "Majestic Hippogriff",
-      "entityIds": [
-        "myth:monster:majestic-hippogriff"
       ],
       "priority": 2
     },
@@ -4669,14 +4015,6 @@
       "priority": 2
     },
     {
-      "slug": "master-sage",
-      "name": "Master Sage",
-      "entityIds": [
-        "cm:monster:master-sage"
-      ],
-      "priority": 2
-    },
-    {
       "slug": "master-samurai",
       "name": "Master Samurai",
       "entityIds": [
@@ -4754,14 +4092,6 @@
       "priority": 2
     },
     {
-      "slug": "medjay-guard",
-      "name": "Medjay Guard",
-      "entityIds": [
-        "myth:monster:medjay-guard"
-      ],
-      "priority": 2
-    },
-    {
       "slug": "meenlock",
       "name": "Meenlock",
       "entityIds": [
@@ -4816,14 +4146,6 @@
       "name": "Mercion",
       "entityIds": [
         "wbtw:monster:mercion"
-      ],
-      "priority": 2
-    },
-    {
-      "slug": "merfolk-salvager",
-      "name": "Merfolk Salvager",
-      "entityIds": [
-        "gos:monster:merfolk-salvager"
       ],
       "priority": 2
     },
@@ -4887,43 +4209,11 @@
       "priority": 2
     },
     {
-      "slug": "mind-flayer-prophet",
-      "name": "Mind Flayer Prophet",
-      "entityIds": [
-        "pabtso:monster:mind-flayer-prophet"
-      ],
-      "priority": 2
-    },
-    {
-      "slug": "mind-flayer-psion",
-      "name": "Mind Flayer Psion",
-      "entityIds": [
-        "vgtm:monster:mind-flayer-psion"
-      ],
-      "priority": 2
-    },
-    {
       "slug": "mindwitness",
       "name": "Mindwitness",
       "entityIds": [
         "mpmm:monster:mindwitness",
         "vgtm:monster:mindwitness"
-      ],
-      "priority": 2
-    },
-    {
-      "slug": "minotaur-archaeologist",
-      "name": "Minotaur Archaeologist",
-      "entityIds": [
-        "bomt:monster:minotaur-archaeologist"
-      ],
-      "priority": 2
-    },
-    {
-      "slug": "minotaur-infiltrator",
-      "name": "Minotaur Infiltrator",
-      "entityIds": [
-        "bomt:monster:minotaur-infiltrator"
       ],
       "priority": 2
     },
@@ -5122,14 +4412,6 @@
       "priority": 2
     },
     {
-      "slug": "moonstone-dragon-wyrmling",
-      "name": "Moonstone Dragon Wyrmling",
-      "entityIds": [
-        "ftod:monster:moonstone-dragon-wyrmling"
-      ],
-      "priority": 2
-    },
-    {
       "slug": "moorbounder",
       "name": "Moorbounder",
       "entityIds": [
@@ -5195,14 +4477,6 @@
       "priority": 2
     },
     {
-      "slug": "mountain-goat",
-      "name": "Mountain Goat",
-      "entityIds": [
-        "idrotf:monster:mountain-goat"
-      ],
-      "priority": 2
-    },
-    {
       "slug": "mountain-troll",
       "name": "Mountain Troll",
       "entityIds": [
@@ -5256,38 +4530,6 @@
       "name": "Mwaxanare",
       "entityIds": [
         "toa:monster:mwaxanare"
-      ],
-      "priority": 2
-    },
-    {
-      "slug": "myconid-adult-caustic-and-euphoria-spores",
-      "name": "Myconid Adult (Caustic and Euphoria Spores)",
-      "entityIds": [
-        "oota:monster:myconid-adult-caustic-and-euphoria-spores"
-      ],
-      "priority": 2
-    },
-    {
-      "slug": "myconid-adult-caustic-and-infestation-spores",
-      "name": "Myconid Adult (Caustic and Infestation Spores)",
-      "entityIds": [
-        "oota:monster:myconid-adult-caustic-and-infestation-spores"
-      ],
-      "priority": 2
-    },
-    {
-      "slug": "myconid-adult-infestation-and-euphoria-spores",
-      "name": "Myconid Adult (Infestation and Euphoria Spores)",
-      "entityIds": [
-        "oota:monster:myconid-adult-infestation-and-euphoria-spores"
-      ],
-      "priority": 2
-    },
-    {
-      "slug": "myconid-sovereign-zuggtmoy-spores",
-      "name": "Myconid Sovereign (Zuggtmoy Spores)",
-      "entityIds": [
-        "oota:monster:myconid-sovereign-zuggtmoy-spores"
       ],
       "priority": 2
     },
@@ -5450,7 +4692,7 @@
     },
     {
       "slug": "nass-lantomir-s-ghost",
-      "name": "Nass Lantomir\u2019s Ghost",
+      "name": "Nass Lantomir’s Ghost",
       "entityIds": [
         "idrotf:monster:nass-lantomir-s-ghost"
       ],
@@ -5599,14 +4841,6 @@
       "priority": 2
     },
     {
-      "slug": "newborn-draugr",
-      "name": "Newborn Draugr",
-      "entityIds": [
-        "myth:monster:newborn-draugr"
-      ],
-      "priority": 2
-    },
-    {
       "slug": "nezznar-the-black-spider",
       "name": "Nezznar the Black Spider",
       "entityIds": [
@@ -5750,14 +4984,6 @@
       "name": "Nisse Tomte",
       "entityIds": [
         "myth:monster:nisse-tomte"
-      ],
-      "priority": 2
-    },
-    {
-      "slug": "noble-hippogriff",
-      "name": "Noble Hippogriff",
-      "entityIds": [
-        "myth:monster:noble-hippogriff"
       ],
       "priority": 2
     },
@@ -5917,42 +5143,6 @@
       "priority": 2
     },
     {
-      "slug": "ogre-battering-ram",
-      "name": "Ogre Battering Ram",
-      "entityIds": [
-        "mpmm:monster:ogre-battering-ram",
-        "mtof:monster:ogre-battering-ram"
-      ],
-      "priority": 2
-    },
-    {
-      "slug": "ogre-bolt-launcher",
-      "name": "Ogre Bolt Launcher",
-      "entityIds": [
-        "mpmm:monster:ogre-bolt-launcher",
-        "mtof:monster:ogre-bolt-launcher"
-      ],
-      "priority": 2
-    },
-    {
-      "slug": "ogre-chain-brute",
-      "name": "Ogre Chain Brute",
-      "entityIds": [
-        "mpmm:monster:ogre-chain-brute",
-        "mtof:monster:ogre-chain-brute"
-      ],
-      "priority": 2
-    },
-    {
-      "slug": "ogre-howdah",
-      "name": "Ogre Howdah",
-      "entityIds": [
-        "mpmm:monster:ogre-howdah",
-        "mtof:monster:ogre-howdah"
-      ],
-      "priority": 2
-    },
-    {
       "slug": "ogremoch",
       "name": "Ogremoch",
       "entityIds": [
@@ -5962,7 +5152,7 @@
     },
     {
       "slug": "ogremoch-s-bane-stone-statue",
-      "name": "Ogremoch\u2019s Bane Stone Statue",
+      "name": "Ogremoch’s Bane Stone Statue",
       "entityIds": [
         "oota:monster:ogremoch-s-bane-stone-statue"
       ],
@@ -6054,54 +5244,6 @@
       "name": "Oracle of Strixhaven",
       "entityIds": [
         "scc:monster:oracle-of-strixhaven"
-      ],
-      "priority": 2
-    },
-    {
-      "slug": "orc-blade-of-ilneval",
-      "name": "Orc Blade of Ilneval",
-      "entityIds": [
-        "vgtm:monster:orc-blade-of-ilneval"
-      ],
-      "priority": 2
-    },
-    {
-      "slug": "orc-claw-of-luthic",
-      "name": "Orc Claw of Luthic",
-      "entityIds": [
-        "vgtm:monster:orc-claw-of-luthic"
-      ],
-      "priority": 2
-    },
-    {
-      "slug": "orc-hand-of-yurtrus",
-      "name": "Orc Hand of Yurtrus",
-      "entityIds": [
-        "vgtm:monster:orc-hand-of-yurtrus"
-      ],
-      "priority": 2
-    },
-    {
-      "slug": "orc-longbow-sentry",
-      "name": "Orc Longbow Sentry",
-      "entityIds": [
-        "tftyp:monster:orc-longbow-sentry"
-      ],
-      "priority": 2
-    },
-    {
-      "slug": "orc-nurtured-one-of-yurtrus",
-      "name": "Orc Nurtured One of Yurtrus",
-      "entityIds": [
-        "vgtm:monster:orc-nurtured-one-of-yurtrus"
-      ],
-      "priority": 2
-    },
-    {
-      "slug": "orc-red-fang-of-shargaas",
-      "name": "Orc Red Fang of Shargaas",
-      "entityIds": [
-        "vgtm:monster:orc-red-fang-of-shargaas"
       ],
       "priority": 2
     },
@@ -6209,14 +5351,6 @@
       "name": "Otis the Historian",
       "entityIds": [
         "rotss-cb:monster:otis-the-historian"
-      ],
-      "priority": 2
-    },
-    {
-      "slug": "otyugh-mutate",
-      "name": "Otyugh Mutate",
-      "entityIds": [
-        "pabtso:monster:otyugh-mutate"
       ],
       "priority": 2
     },
@@ -6398,30 +5532,6 @@
       "priority": 2
     },
     {
-      "slug": "pirate-bosun",
-      "name": "Pirate Bosun",
-      "entityIds": [
-        "gos:monster:pirate-bosun"
-      ],
-      "priority": 2
-    },
-    {
-      "slug": "pirate-deck-wizard",
-      "name": "Pirate Deck Wizard",
-      "entityIds": [
-        "gos:monster:pirate-deck-wizard"
-      ],
-      "priority": 2
-    },
-    {
-      "slug": "pirate-first-mate",
-      "name": "Pirate First Mate",
-      "entityIds": [
-        "gos:monster:pirate-first-mate"
-      ],
-      "priority": 2
-    },
-    {
       "slug": "pixiu",
       "name": "Pixiu",
       "entityIds": [
@@ -6482,15 +5592,6 @@
       "name": "Polukranos",
       "entityIds": [
         "mot:monster:polukranos"
-      ],
-      "priority": 2
-    },
-    {
-      "slug": "priest-of-osybus",
-      "name": "Priest of Osybus",
-      "entityIds": [
-        "veor:monster:priest-of-osybus",
-        "vrgr:monster:priest-of-osybus"
       ],
       "priority": 2
     },
@@ -6755,26 +5856,10 @@
       "priority": 2
     },
     {
-      "slug": "sobek-crocodile",
-      "name": "Sobek Crocodile",
-      "entityIds": [
-        "myth:monster:sobek-crocodile"
-      ],
-      "priority": 2
-    },
-    {
       "slug": "solar-bastion-knight",
       "name": "Solar Bastion Knight",
       "entityIds": [
         "bomt:monster:solar-bastion-knight"
-      ],
-      "priority": 2
-    },
-    {
-      "slug": "solar-dragon-wyrmling",
-      "name": "Solar Dragon Wyrmling",
-      "entityIds": [
-        "bam:monster:solar-dragon-wyrmling"
       ],
       "priority": 2
     },
@@ -6937,22 +6022,6 @@
       "entityIds": [
         "mpmm:monster:spirit-troll",
         "mtof:monster:spirit-troll"
-      ],
-      "priority": 2
-    },
-    {
-      "slug": "spitting-mimic",
-      "name": "Spitting Mimic",
-      "entityIds": [
-        "idrotf:monster:spitting-mimic"
-      ],
-      "priority": 2
-    },
-    {
-      "slug": "spotted-lion",
-      "name": "Spotted Lion",
-      "entityIds": [
-        "bgg:monster:spotted-lion"
       ],
       "priority": 2
     },
@@ -7235,14 +6304,6 @@
       "priority": 2
     },
     {
-      "slug": "strahd-zombie",
-      "name": "Strahd Zombie",
-      "entityIds": [
-        "cos:monster:strahd-zombie"
-      ],
-      "priority": 2
-    },
-    {
       "slug": "strahd-s-animated-armor",
       "name": "Strahd's Animated Armor",
       "entityIds": [
@@ -7365,7 +6426,7 @@
     },
     {
       "slug": "svart-lfar-nightbringer",
-      "name": "Svart\u00e1lfar Nightbringer",
+      "name": "Svartálfar Nightbringer",
       "entityIds": [
         "myth:monster:svartalfar-nightbringer"
       ],
@@ -7373,7 +6434,7 @@
     },
     {
       "slug": "svart-lfar-nightwarden",
-      "name": "Svart\u00e1lfar Nightwarden",
+      "name": "Svartálfar Nightwarden",
       "entityIds": [
         "myth:monster:svartalfar-nightwarden"
       ],
@@ -7381,7 +6442,7 @@
     },
     {
       "slug": "svart-lfar-shadowblade",
-      "name": "Svart\u00e1lfar Shadowblade",
+      "name": "Svartálfar Shadowblade",
       "entityIds": [
         "myth:monster:svartalfar-shadowblade"
       ],
@@ -7389,7 +6450,7 @@
     },
     {
       "slug": "svart-lfar-spellweaver",
-      "name": "Svart\u00e1lfar Spellweaver",
+      "name": "Svartálfar Spellweaver",
       "entityIds": [
         "myth:monster:svartalfar-spellweaver"
       ],
@@ -7573,14 +6634,6 @@
       "priority": 2
     },
     {
-      "slug": "tallfolk-raider",
-      "name": "Tallfolk Raider",
-      "entityIds": [
-        "rotss-cb:monster:tallfolk-raider"
-      ],
-      "priority": 2
-    },
-    {
       "slug": "talon-beast",
       "name": "Talon Beast",
       "entityIds": [
@@ -7626,14 +6679,6 @@
       "name": "Targor Bloodsword",
       "entityIds": [
         "lmop:monster:targor-bloodsword"
-      ],
-      "priority": 2
-    },
-    {
-      "slug": "tarkanan-assassin",
-      "name": "Tarkanan Assassin",
-      "entityIds": [
-        "erlw:monster:tarkanan-assassin"
       ],
       "priority": 2
     },
@@ -7730,14 +6775,6 @@
       "name": "Tengu Warrior",
       "entityIds": [
         "myth:monster:tengu-warrior"
-      ],
-      "priority": 2
-    },
-    {
-      "slug": "tenvodd-champion-raid-cleric",
-      "name": "Tenvodd Champion Raid Cleric",
-      "entityIds": [
-        "rotss-cb:monster:tenvodd-champion-raid-cleric"
       ],
       "priority": 2
     },
@@ -7878,14 +6915,6 @@
       "priority": 2
     },
     {
-      "slug": "theran-chimera",
-      "name": "Theran Chimera",
-      "entityIds": [
-        "mot:monster:theran-chimera"
-      ],
-      "priority": 2
-    },
-    {
       "slug": "thonir-of-valholl",
       "name": "Thonir of Valholl",
       "entityIds": [
@@ -7931,30 +6960,6 @@
       "name": "Three-Tailed Kitsune",
       "entityIds": [
         "myth:monster:three-tailed-kitsune"
-      ],
-      "priority": 2
-    },
-    {
-      "slug": "thri-kreen-gladiator",
-      "name": "Thri-kreen Gladiator",
-      "entityIds": [
-        "bam:monster:thri-kreen-gladiator"
-      ],
-      "priority": 2
-    },
-    {
-      "slug": "thri-kreen-hunter",
-      "name": "Thri-kreen Hunter",
-      "entityIds": [
-        "bam:monster:thri-kreen-hunter"
-      ],
-      "priority": 2
-    },
-    {
-      "slug": "thri-kreen-mystic",
-      "name": "Thri-kreen Mystic",
-      "entityIds": [
-        "bam:monster:thri-kreen-mystic"
       ],
       "priority": 2
     },
@@ -8098,14 +7103,6 @@
       "priority": 2
     },
     {
-      "slug": "topaz-dragon-wyrmling",
-      "name": "Topaz Dragon Wyrmling",
-      "entityIds": [
-        "ftod:monster:topaz-dragon-wyrmling"
-      ],
-      "priority": 2
-    },
-    {
       "slug": "topi",
       "name": "Topi",
       "entityIds": [
@@ -8148,14 +7145,6 @@
       "priority": 2
     },
     {
-      "slug": "tower-sage",
-      "name": "Tower Sage",
-      "entityIds": [
-        "qftis:monster:tower-sage"
-      ],
-      "priority": 2
-    },
-    {
       "slug": "trandil",
       "name": "Trandil",
       "entityIds": [
@@ -8194,14 +7183,6 @@
       "entityIds": [
         "mpmm:monster:trapper",
         "vgtm:monster:trapper"
-      ],
-      "priority": 2
-    },
-    {
-      "slug": "treant-sapling",
-      "name": "Treant Sapling",
-      "entityIds": [
-        "wbtw:monster:treant-sapling"
       ],
       "priority": 2
     },
@@ -8296,34 +7277,10 @@
       "priority": 2
     },
     {
-      "slug": "troglodyte-champion-of-laogzed",
-      "name": "Troglodyte Champion of Laogzed",
-      "entityIds": [
-        "oota:monster:troglodyte-champion-of-laogzed"
-      ],
-      "priority": 2
-    },
-    {
       "slug": "troll-amalgam",
       "name": "Troll Amalgam",
       "entityIds": [
         "bgg:monster:troll-amalgam"
-      ],
-      "priority": 2
-    },
-    {
-      "slug": "troll-mutate",
-      "name": "Troll Mutate",
-      "entityIds": [
-        "bgg:monster:troll-mutate"
-      ],
-      "priority": 2
-    },
-    {
-      "slug": "troll-whelp",
-      "name": "Troll Whelp",
-      "entityIds": [
-        "myth:monster:troll-whelp"
       ],
       "priority": 2
     },
@@ -8376,14 +7333,6 @@
       "priority": 2
     },
     {
-      "slug": "two-headed-cerberus",
-      "name": "Two-Headed Cerberus",
-      "entityIds": [
-        "mot:monster:two-headed-cerberus"
-      ],
-      "priority": 2
-    },
-    {
       "slug": "typhon",
       "name": "Typhon",
       "entityIds": [
@@ -8432,22 +7381,6 @@
       "priority": 2
     },
     {
-      "slug": "ulfhednar-berserker",
-      "name": "Ulfhednar Berserker",
-      "entityIds": [
-        "myth:monster:ulfhednar-berserker"
-      ],
-      "priority": 2
-    },
-    {
-      "slug": "ulfhednar-scout",
-      "name": "Ulfhednar Scout",
-      "entityIds": [
-        "myth:monster:ulfhednar-scout"
-      ],
-      "priority": 2
-    },
-    {
       "slug": "ulfhednar-shaman",
       "name": "Ulfhednar Shaman",
       "entityIds": [
@@ -8460,14 +7393,6 @@
       "name": "Ulfhednar Vargrherjar",
       "entityIds": [
         "myth:monster:ulfhednar-vargrherjar"
-      ],
-      "priority": 2
-    },
-    {
-      "slug": "ulfhednar-war-priest",
-      "name": "Ulfhednar War-Priest",
-      "entityIds": [
-        "myth:monster:ulfhednar-war-priest"
       ],
       "priority": 2
     },
@@ -8501,14 +7426,6 @@
       "name": "Undead Spirit",
       "entityIds": [
         "tcoe:monster:undead-spirit"
-      ],
-      "priority": 2
-    },
-    {
-      "slug": "underworld-cerberus",
-      "name": "Underworld Cerberus",
-      "entityIds": [
-        "mot:monster:underworld-cerberus"
       ],
       "priority": 2
     },
@@ -8581,14 +7498,6 @@
       "name": "Vajra Safahr",
       "entityIds": [
         "wdh:monster:vajra-safahr"
-      ],
-      "priority": 2
-    },
-    {
-      "slug": "valenar-hawk",
-      "name": "Valenar Hawk",
-      "entityIds": [
-        "erlw:monster:valenar-hawk"
       ],
       "priority": 2
     },
@@ -8685,14 +7594,6 @@
       "name": "Vampiric Jade Statue",
       "entityIds": [
         "gos:monster:vampiric-jade-statue"
-      ],
-      "priority": 2
-    },
-    {
-      "slug": "vampiric-mind-flayer",
-      "name": "Vampiric Mind Flayer",
-      "entityIds": [
-        "vrgr:monster:vampiric-mind-flayer"
       ],
       "priority": 2
     },
@@ -8830,15 +7731,6 @@
       "name": "Venerable Immortal Cultivator",
       "entityIds": [
         "myth:monster:venerable-immortal-cultivator"
-      ],
-      "priority": 2
-    },
-    {
-      "slug": "venom-troll",
-      "name": "Venom Troll",
-      "entityIds": [
-        "mpmm:monster:venom-troll",
-        "mtof:monster:venom-troll"
       ],
       "priority": 2
     },
@@ -8981,7 +7873,7 @@
     },
     {
       "slug": "v-lv",
-      "name": "V\u00f6lv",
+      "name": "Völv",
       "entityIds": [
         "rotss-cb:monster:volv"
       ],
@@ -9020,14 +7912,6 @@
       "priority": 2
     },
     {
-      "slug": "war-camel",
-      "name": "War Camel",
-      "entityIds": [
-        "myth:monster:war-camel"
-      ],
-      "priority": 2
-    },
-    {
       "slug": "war-priest",
       "name": "War Priest",
       "entityIds": [
@@ -9041,30 +7925,6 @@
       "name": "War Squad",
       "entityIds": [
         "rotss-cb:monster:war-squad"
-      ],
-      "priority": 2
-    },
-    {
-      "slug": "war-elephant",
-      "name": "War-Elephant",
-      "entityIds": [
-        "hoto:monster:war-elephant"
-      ],
-      "priority": 2
-    },
-    {
-      "slug": "war-rhinoceros",
-      "name": "War-Rhinoceros",
-      "entityIds": [
-        "hoto:monster:war-rhinoceros"
-      ],
-      "priority": 2
-    },
-    {
-      "slug": "war-tiger",
-      "name": "War-Tiger",
-      "entityIds": [
-        "hoto:monster:war-tiger"
       ],
       "priority": 2
     },
@@ -9161,29 +8021,11 @@
       "priority": 2
     },
     {
-      "slug": "wasteland-dragonnel",
-      "name": "Wasteland Dragonnel",
-      "entityIds": [
-        "sotdq:monster:wasteland-dragonnel"
-      ],
-      "priority": 2
-    },
-    {
       "slug": "wastrilith",
       "name": "Wastrilith",
       "entityIds": [
         "mpmm:monster:wastrilith",
         "mtof:monster:wastrilith"
-      ],
-      "priority": 2
-    },
-    {
-      "slug": "water-elemental-myrmidon",
-      "name": "Water Elemental Myrmidon",
-      "entityIds": [
-        "mpmm:monster:water-elemental-myrmidon",
-        "mtof:monster:water-elemental-myrmidon",
-        "pota:monster:water-elemental-myrmidon"
       ],
       "priority": 2
     },
@@ -9242,14 +8084,6 @@
       "name": "Werevulture",
       "entityIds": [
         "bomt:monster:werevulture"
-      ],
-      "priority": 2
-    },
-    {
-      "slug": "werewolf-alpha",
-      "name": "Werewolf Alpha",
-      "entityIds": [
-        "myth:monster:werewolf-alpha"
       ],
       "priority": 2
     },
@@ -9392,14 +8226,6 @@
       "priority": 2
     },
     {
-      "slug": "winged-lindworm-whelp",
-      "name": "Winged Lindworm Whelp",
-      "entityIds": [
-        "myth:monster:winged-lindworm-whelp"
-      ],
-      "priority": 2
-    },
-    {
       "slug": "winged-lion",
       "name": "Winged Lion",
       "entityIds": [
@@ -9514,7 +8340,7 @@
     },
     {
       "slug": "wood-elf-wizard-queen-s-agent",
-      "name": "Wood Elf Wizard (Queen\u2019s Agent)",
+      "name": "Wood Elf Wizard (Queen’s Agent)",
       "entityIds": [
         "cm:monster:wood-elf-wizard-queen-s-agent"
       ],
@@ -9526,14 +8352,6 @@
       "entityIds": [
         "mpmm:monster:wood-woad",
         "vgtm:monster:wood-woad"
-      ],
-      "priority": 2
-    },
-    {
-      "slug": "woolly-rhinoceros",
-      "name": "Woolly Rhinoceros",
-      "entityIds": [
-        "rotss-cb:monster:woolly-rhinoceros"
       ],
       "priority": 2
     },
@@ -9785,99 +8603,10 @@
       "priority": 2
     },
     {
-      "slug": "yeti-leader",
-      "name": "Yeti Leader",
-      "entityIds": [
-        "tftyp:monster:yeti-leader"
-      ],
-      "priority": 2
-    },
-    {
-      "slug": "yeti-tyke",
-      "name": "Yeti Tyke",
-      "entityIds": [
-        "idrotf:monster:yeti-tyke"
-      ],
-      "priority": 2
-    },
-    {
       "slug": "yoten-devotee",
       "name": "Yoten Devotee",
       "entityIds": [
         "rotss-cb:monster:yoten-devotee"
-      ],
-      "priority": 2
-    },
-    {
-      "slug": "young-amethyst-dragon",
-      "name": "Young Amethyst Dragon",
-      "entityIds": [
-        "ftod:monster:young-amethyst-dragon"
-      ],
-      "priority": 2
-    },
-    {
-      "slug": "young-bulette",
-      "name": "Young Bulette",
-      "entityIds": [
-        "pota:monster:young-bulette"
-      ],
-      "priority": 2
-    },
-    {
-      "slug": "young-crystal-dragon",
-      "name": "Young Crystal Dragon",
-      "entityIds": [
-        "ftod:monster:young-crystal-dragon"
-      ],
-      "priority": 2
-    },
-    {
-      "slug": "young-deep-dragon",
-      "name": "Young Deep Dragon",
-      "entityIds": [
-        "ftod:monster:young-deep-dragon"
-      ],
-      "priority": 2
-    },
-    {
-      "slug": "young-dragon-turtle",
-      "name": "Young Dragon Turtle",
-      "entityIds": [
-        "ftod:monster:young-dragon-turtle"
-      ],
-      "priority": 2
-    },
-    {
-      "slug": "young-emerald-dragon",
-      "name": "Young Emerald Dragon",
-      "entityIds": [
-        "ftod:monster:young-emerald-dragon"
-      ],
-      "priority": 2
-    },
-    {
-      "slug": "young-fang-dragon",
-      "name": "Young Fang Dragon",
-      "entityIds": [
-        "sod:monster:young-fang-dragon"
-      ],
-      "priority": 2
-    },
-    {
-      "slug": "young-grimnir-wolf",
-      "name": "Young Grimnir Wolf",
-      "entityIds": [
-        "rotss-cb:monster:young-grimnir-wolf",
-        "rotss-pg:monster:young-grimnir-wolf"
-      ],
-      "priority": 2
-    },
-    {
-      "slug": "young-hook-horror",
-      "name": "Young Hook Horror",
-      "entityIds": [
-        "oota:monster:young-hook-horror"
       ],
       "priority": 2
     },
@@ -9891,42 +8620,10 @@
       "priority": 2
     },
     {
-      "slug": "young-lindworm",
-      "name": "Young Lindworm",
-      "entityIds": [
-        "myth:monster:young-lindworm"
-      ],
-      "priority": 2
-    },
-    {
       "slug": "young-longma",
       "name": "Young Longma",
       "entityIds": [
         "myth:monster:young-longma"
-      ],
-      "priority": 2
-    },
-    {
-      "slug": "young-lunar-dragon",
-      "name": "Young Lunar Dragon",
-      "entityIds": [
-        "bam:monster:young-lunar-dragon"
-      ],
-      "priority": 2
-    },
-    {
-      "slug": "young-moonstone-dragon",
-      "name": "Young Moonstone Dragon",
-      "entityIds": [
-        "ftod:monster:young-moonstone-dragon"
-      ],
-      "priority": 2
-    },
-    {
-      "slug": "young-ogre",
-      "name": "Young Ogre",
-      "entityIds": [
-        "sod:monster:young-ogre"
       ],
       "priority": 2
     },
@@ -9955,22 +8652,6 @@
       "priority": 2
     },
     {
-      "slug": "young-roc",
-      "name": "Young Roc",
-      "entityIds": [
-        "myth:monster:young-roc"
-      ],
-      "priority": 2
-    },
-    {
-      "slug": "young-sapphire-dragon",
-      "name": "Young Sapphire Dragon",
-      "entityIds": [
-        "ftod:monster:young-sapphire-dragon"
-      ],
-      "priority": 2
-    },
-    {
       "slug": "young-sea-serpent",
       "name": "Young Sea Serpent",
       "entityIds": [
@@ -9983,22 +8664,6 @@
       "name": "Young Serpent",
       "entityIds": [
         "rotss-cb:monster:young-serpent"
-      ],
-      "priority": 2
-    },
-    {
-      "slug": "young-solar-dragon",
-      "name": "Young Solar Dragon",
-      "entityIds": [
-        "bam:monster:young-solar-dragon"
-      ],
-      "priority": 2
-    },
-    {
-      "slug": "young-topaz-dragon",
-      "name": "Young Topaz Dragon",
-      "entityIds": [
-        "ftod:monster:young-topaz-dragon"
       ],
       "priority": 2
     },
@@ -10030,42 +8695,6 @@
       "priority": 2
     },
     {
-      "slug": "yuan-ti-malison-types-4-and-5",
-      "name": "Yuan-ti Malison (Types 4 and 5)",
-      "entityIds": [
-        "vgtm:monster:yuan-ti-malison-types-4-and-5"
-      ],
-      "priority": 2
-    },
-    {
-      "slug": "yuan-ti-mind-whisperer",
-      "name": "Yuan-ti Mind Whisperer",
-      "entityIds": [
-        "mpmm:monster:yuan-ti-mind-whisperer",
-        "vgtm:monster:yuan-ti-mind-whisperer"
-      ],
-      "priority": 2
-    },
-    {
-      "slug": "yuan-ti-nightmare-speaker",
-      "name": "Yuan-ti Nightmare Speaker",
-      "entityIds": [
-        "mpmm:monster:yuan-ti-nightmare-speaker",
-        "toa:monster:yuan-ti-nightmare-speaker",
-        "vgtm:monster:yuan-ti-nightmare-speaker"
-      ],
-      "priority": 2
-    },
-    {
-      "slug": "yuan-ti-pit-master",
-      "name": "Yuan-ti Pit Master",
-      "entityIds": [
-        "mpmm:monster:yuan-ti-pit-master",
-        "vgtm:monster:yuan-ti-pit-master"
-      ],
-      "priority": 2
-    },
-    {
       "slug": "yuki-onna",
       "name": "Yuki-onna",
       "entityIds": [
@@ -10086,14 +8715,6 @@
       "name": "Yz",
       "entityIds": [
         "sod:monster:yz"
-      ],
-      "priority": 2
-    },
-    {
-      "slug": "zakya-rakshasa",
-      "name": "Zakya Rakshasa",
-      "entityIds": [
-        "erlw:monster:zakya-rakshasa"
       ],
       "priority": 2
     },
@@ -10148,14 +8769,6 @@
       "priority": 2
     },
     {
-      "slug": "zhentarim-thug",
-      "name": "Zhentarim Thug",
-      "entityIds": [
-        "oota:monster:zhentarim-thug"
-      ],
-      "priority": 2
-    },
-    {
       "slug": "zi-liang",
       "name": "Zi Liang",
       "entityIds": [
@@ -10200,30 +8813,6 @@
       "name": "Zodar",
       "entityIds": [
         "bam:monster:zodar"
-      ],
-      "priority": 2
-    },
-    {
-      "slug": "zombie-clot",
-      "name": "Zombie Clot",
-      "entityIds": [
-        "vrgr:monster:zombie-clot"
-      ],
-      "priority": 2
-    },
-    {
-      "slug": "zombie-plague-spreader",
-      "name": "Zombie Plague Spreader",
-      "entityIds": [
-        "vrgr:monster:zombie-plague-spreader"
-      ],
-      "priority": 2
-    },
-    {
-      "slug": "zombie-raider",
-      "name": "Zombie Raider",
-      "entityIds": [
-        "rotss-cb:monster:zombie-raider"
       ],
       "priority": 2
     },
