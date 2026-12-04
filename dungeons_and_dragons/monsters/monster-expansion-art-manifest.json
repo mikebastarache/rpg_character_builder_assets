@@ -1,8 +1,8 @@
 {
   "generator": "built-in image_gen",
   "requestedUnique": 2036,
-  "completed": 1454,
-  "remaining": 582,
+  "completed": 1484,
+  "remaining": 552,
   "completedCore": 116,
   "requestedCore": 116,
   "images": [
@@ -21146,6 +21146,24 @@
       "promptRecord": "/Users/mikebastarache/htdocs/dnd_character_builder/tmp/dnd-monster-art-2026-11-27/generated/necrichor.json"
     },
     {
+      "slug": "necromancer-wizard",
+      "name": "Necromancer Wizard",
+      "filename": "necromancer-wizard.webp",
+      "entityIds": [
+        "mpmm:monster:necromancer-wizard",
+        "veor:monster:necromancer-wizard"
+      ],
+      "generator": "built-in image_gen",
+      "source": "/Users/mikebastarache/.codex/generated_images/01a20a51-d688-7aa2-b053-75824e0d488c/exec-200d81b0-65eb-4e84-8286-0657dd191112.png",
+      "dimensions": [
+        280,
+        480
+      ],
+      "transparentBackground": true,
+      "sha256": "79f26a208b3c1a9cf0fef586ad2cce54309011683b287f254611147532894a1e",
+      "promptRecord": "/Users/mikebastarache/htdocs/dnd_character_builder/tmp/dnd-monster-art-2026-11-27/generated/necromancer-wizard.json"
+    },
+    {
       "slug": "necromancer",
       "name": "Necromancer",
       "filename": "necromancer.webp",
@@ -21164,6 +21182,23 @@
       "promptRecord": "/Users/mikebastarache/htdocs/dnd_character_builder/tmp/dnd-monster-art-2026-11-27/generated/necromancer.json"
     },
     {
+      "slug": "necromite-of-myrkul",
+      "name": "Necromite of Myrkul",
+      "filename": "necromite-of-myrkul.webp",
+      "entityIds": [
+        "bgdia:monster:necromite-of-myrkul"
+      ],
+      "generator": "built-in image_gen",
+      "source": "/Users/mikebastarache/.codex/generated_images/01a20a51-d688-7aa2-b053-75824e0d488c/exec-c1c3d32e-7288-4e8d-a408-46150f06d380.png",
+      "dimensions": [
+        280,
+        480
+      ],
+      "transparentBackground": true,
+      "sha256": "f6eda0d582fc84f9d7618d3a72cf7d5a20234a03b0228bb7a8ba4cb8a2ed75a5",
+      "promptRecord": "/Users/mikebastarache/htdocs/dnd_character_builder/tmp/dnd-monster-art-2026-11-27/generated/necromite-of-myrkul.json"
+    },
+    {
       "slug": "needle-blight",
       "name": "Needle Blight",
       "filename": "needle-blight.webp",
@@ -21179,6 +21214,489 @@
       "transparentBackground": true,
       "sha256": "3831221073bfa41d335cdb77e64cdffbec86caef767a5879bc139f44a5a20e84",
       "promptRecord": "/Users/mikebastarache/htdocs/dnd_character_builder/tmp/dnd-monster-art-2026-11-27/generated/needle-blight.json"
+    },
+    {
+      "slug": "neh-thalggu",
+      "name": "Neh-thalggu",
+      "filename": "neh-thalggu.webp",
+      "entityIds": [
+        "bam:monster:neh-thalggu"
+      ],
+      "generator": "built-in image_gen",
+      "source": "/Users/mikebastarache/.codex/generated_images/01a20a51-d688-7aa2-b053-75824e0d488c/exec-ef9708bc-444e-4ba1-b276-2106fabcd802.png",
+      "dimensions": [
+        280,
+        480
+      ],
+      "transparentBackground": true,
+      "sha256": "5d7b4a19214d78c7a19a28c4e247d200e011cf93d7340c659badad8d3d0c594b",
+      "promptRecord": "/Users/mikebastarache/htdocs/dnd_character_builder/tmp/dnd-monster-art-2026-11-27/generated/neh-thalggu.json"
+    },
+    {
+      "slug": "nemisis",
+      "name": "Nemisis",
+      "filename": "nemisis.webp",
+      "entityIds": [
+        "sod:monster:nemisis"
+      ],
+      "generator": "built-in image_gen",
+      "source": "/Users/mikebastarache/.codex/generated_images/01a20a51-d688-7aa2-b053-75824e0d488c/exec-5335abd9-2a54-4f6e-8bfc-3183c793c276.png",
+      "dimensions": [
+        280,
+        480
+      ],
+      "transparentBackground": true,
+      "sha256": "a11195d20806961b96645a67d62d6d73835ad04fbfbd5638678a2b14ad814923",
+      "promptRecord": "/Users/mikebastarache/htdocs/dnd_character_builder/tmp/dnd-monster-art-2026-11-27/generated/nemisis.json"
+    },
+    {
+      "slug": "neogi-hatchling-swarm",
+      "name": "Neogi Hatchling Swarm",
+      "filename": "neogi-hatchling-swarm.webp",
+      "entityIds": [
+        "bam:monster:neogi-hatchling-swarm"
+      ],
+      "generator": "built-in image_gen",
+      "source": "/Users/mikebastarache/.codex/generated_images/01a20a51-d688-7aa2-b053-75824e0d488c/exec-d7554aae-75e1-459f-9ab4-5f4e87c0cae0.png",
+      "dimensions": [
+        280,
+        480
+      ],
+      "transparentBackground": true,
+      "sha256": "611e68688f28a3273f49914638bc4c19b8ba25c496369ffc238a25f41052b808",
+      "promptRecord": "/Users/mikebastarache/htdocs/dnd_character_builder/tmp/dnd-monster-art-2026-11-27/generated/neogi-hatchling-swarm.json"
+    },
+    {
+      "slug": "neogi-hatchling",
+      "name": "Neogi Hatchling",
+      "filename": "neogi-hatchling.webp",
+      "entityIds": [
+        "mpmm:monster:neogi-hatchling",
+        "vgtm:monster:neogi-hatchling"
+      ],
+      "generator": "built-in image_gen",
+      "source": "/Users/mikebastarache/.codex/generated_images/01a20a51-d688-7aa2-b053-75824e0d488c/exec-5310cf5a-4fd5-4a7b-929d-197868c0bfc9.png",
+      "dimensions": [
+        280,
+        480
+      ],
+      "transparentBackground": true,
+      "sha256": "7511d2464673bbafd99eb5168a24195c9d3b5cfa87937d34f6f2d922b46d0384",
+      "promptRecord": "/Users/mikebastarache/htdocs/dnd_character_builder/tmp/dnd-monster-art-2026-11-27/generated/neogi-hatchling.json"
+    },
+    {
+      "slug": "neogi-master",
+      "name": "Neogi Master",
+      "filename": "neogi-master.webp",
+      "entityIds": [
+        "mpmm:monster:neogi-master",
+        "vgtm:monster:neogi-master"
+      ],
+      "generator": "built-in image_gen",
+      "source": "/Users/mikebastarache/.codex/generated_images/01a20a51-d688-7aa2-b053-75824e0d488c/exec-f28d784d-7945-4f0e-88c6-fa2f3cf8ae8a.png",
+      "dimensions": [
+        280,
+        480
+      ],
+      "transparentBackground": true,
+      "sha256": "f361618f17b4f56540683ece4267f3830215cd7915773a3d302cffd673a87ea3",
+      "promptRecord": "/Users/mikebastarache/htdocs/dnd_character_builder/tmp/dnd-monster-art-2026-11-27/generated/neogi-master.json"
+    },
+    {
+      "slug": "neogi-pirate",
+      "name": "Neogi Pirate",
+      "filename": "neogi-pirate.webp",
+      "entityIds": [
+        "bam:monster:neogi-pirate"
+      ],
+      "generator": "built-in image_gen",
+      "source": "/Users/mikebastarache/.codex/generated_images/01a20a51-d688-7aa2-b053-75824e0d488c/exec-e4f21dcf-3f08-46a8-a20a-9771294da123.png",
+      "dimensions": [
+        280,
+        480
+      ],
+      "transparentBackground": true,
+      "sha256": "a5d6f90a0de582b355c1ed06dd5f92fbe2d4d04192dba8196bec300453f09cc0",
+      "promptRecord": "/Users/mikebastarache/htdocs/dnd_character_builder/tmp/dnd-monster-art-2026-11-27/generated/neogi-pirate.json"
+    },
+    {
+      "slug": "neogi-void-hunter",
+      "name": "Neogi Void Hunter",
+      "filename": "neogi-void-hunter.webp",
+      "entityIds": [
+        "bam:monster:neogi-void-hunter"
+      ],
+      "generator": "built-in image_gen",
+      "source": "/Users/mikebastarache/.codex/generated_images/01a20a51-d688-7aa2-b053-75824e0d488c/exec-429c0419-8cb1-4eee-afa6-ecc4c8900ade.png",
+      "dimensions": [
+        280,
+        480
+      ],
+      "transparentBackground": true,
+      "sha256": "6f2f32fcb58be4cdd22c4eeda305e0d2d055be189d68a4f96f56086b1716449e",
+      "promptRecord": "/Users/mikebastarache/htdocs/dnd_character_builder/tmp/dnd-monster-art-2026-11-27/generated/neogi-void-hunter.json"
+    },
+    {
+      "slug": "neogi",
+      "name": "Neogi",
+      "filename": "neogi.webp",
+      "entityIds": [
+        "mpmm:monster:neogi",
+        "vgtm:monster:neogi"
+      ],
+      "generator": "built-in image_gen",
+      "source": "/Users/mikebastarache/.codex/generated_images/01a20a51-d688-7aa2-b053-75824e0d488c/exec-9cf011ab-2050-40df-8f4c-f8ebf2f095ce.png",
+      "dimensions": [
+        280,
+        480
+      ],
+      "transparentBackground": true,
+      "sha256": "a6a418425d9f1389abe4a4e9598a56f6dd718d1900d47632113d1d3c77ea687c",
+      "promptRecord": "/Users/mikebastarache/htdocs/dnd_character_builder/tmp/dnd-monster-art-2026-11-27/generated/neogi.json"
+    },
+    {
+      "slug": "neothelid",
+      "name": "Neothelid",
+      "filename": "neothelid.webp",
+      "entityIds": [
+        "mpmm:monster:neothelid",
+        "vgtm:monster:neothelid"
+      ],
+      "generator": "built-in image_gen",
+      "source": "/Users/mikebastarache/.codex/generated_images/01a20a51-d688-7aa2-b053-75824e0d488c/exec-b1f2d61e-67f7-4825-aa65-a61b2042d121.png",
+      "dimensions": [
+        280,
+        480
+      ],
+      "transparentBackground": true,
+      "sha256": "a8e6ed0ebcae037e06ce4937277402288ead626b44f6d0169adcb32c48a1e1e1",
+      "promptRecord": "/Users/mikebastarache/htdocs/dnd_character_builder/tmp/dnd-monster-art-2026-11-27/generated/neothelid.json"
+    },
+    {
+      "slug": "nephelai",
+      "name": "Nephelai",
+      "filename": "nephelai.webp",
+      "entityIds": [
+        "myth:monster:nephelai"
+      ],
+      "generator": "built-in image_gen",
+      "source": "/Users/mikebastarache/.codex/generated_images/01a20a51-d688-7aa2-b053-75824e0d488c/exec-4ffbf64d-3a0e-439d-a02e-0c02c96991b0.png",
+      "dimensions": [
+        280,
+        480
+      ],
+      "transparentBackground": true,
+      "sha256": "db618b510b016dd5e8ddccc9ca3654081178989c872c83c131f2a16f18955f08",
+      "promptRecord": "/Users/mikebastarache/htdocs/dnd_character_builder/tmp/dnd-monster-art-2026-11-27/generated/nephelai.json"
+    },
+    {
+      "slug": "nereid",
+      "name": "Nereid",
+      "filename": "nereid.webp",
+      "entityIds": [
+        "tftyp:monster:nereid"
+      ],
+      "generator": "built-in image_gen",
+      "source": "/Users/mikebastarache/.codex/generated_images/01a20a51-d688-7aa2-b053-75824e0d488c/exec-f4f29639-376e-40b1-a31c-75ad10535af9.png",
+      "dimensions": [
+        280,
+        480
+      ],
+      "transparentBackground": true,
+      "sha256": "636ce8e802502e5638d56e8d1d507571c209bf4c28bb2a1ce48cc3e943a27941",
+      "promptRecord": "/Users/mikebastarache/htdocs/dnd_character_builder/tmp/dnd-monster-art-2026-11-27/generated/nereid.json"
+    },
+    {
+      "slug": "neronvain",
+      "name": "Neronvain",
+      "filename": "neronvain.webp",
+      "entityIds": [
+        "tod:monster:neronvain"
+      ],
+      "generator": "built-in image_gen",
+      "source": "/Users/mikebastarache/.codex/generated_images/01a20a51-d688-7aa2-b053-75824e0d488c/exec-4faa907f-f7a5-4a00-b210-ae633a75a3c7.png",
+      "dimensions": [
+        280,
+        480
+      ],
+      "transparentBackground": true,
+      "sha256": "467ad30eddfb058586cdd1d05170f3dee586c57cf40d106aec288a03f35be5d6",
+      "promptRecord": "/Users/mikebastarache/htdocs/dnd_character_builder/tmp/dnd-monster-art-2026-11-27/generated/neronvain.json"
+    },
+    {
+      "slug": "newborn-draugr",
+      "name": "Newborn Draugr",
+      "filename": "newborn-draugr.webp",
+      "entityIds": [
+        "myth:monster:newborn-draugr"
+      ],
+      "generator": "built-in image_gen",
+      "source": "/Users/mikebastarache/.codex/generated_images/01a20a51-d688-7aa2-b053-75824e0d488c/exec-4d7efca9-f4fa-4940-9315-190048f8b75a.png",
+      "dimensions": [
+        280,
+        480
+      ],
+      "transparentBackground": true,
+      "sha256": "e378cee7ca7d677ccf456d5e8353310c952e079b8c605c8cb7de80da578d72cd",
+      "promptRecord": "/Users/mikebastarache/htdocs/dnd_character_builder/tmp/dnd-monster-art-2026-11-27/generated/newborn-draugr.json"
+    },
+    {
+      "slug": "nezznar-the-black-spider",
+      "name": "Nezznar the Black Spider",
+      "filename": "nezznar-the-black-spider.webp",
+      "entityIds": [
+        "lmop:monster:nezznar-the-black-spider"
+      ],
+      "generator": "built-in image_gen",
+      "source": "/Users/mikebastarache/.codex/generated_images/01a20a51-d688-7aa2-b053-75824e0d488c/exec-bc083b0a-6cdb-4ed9-8b5f-86161018cbfe.png",
+      "dimensions": [
+        280,
+        480
+      ],
+      "transparentBackground": true,
+      "sha256": "d93f505dd36148558797f7edade83c90364e49c84f4f9e7191fda9c3d09e7eed",
+      "promptRecord": "/Users/mikebastarache/htdocs/dnd_character_builder/tmp/dnd-monster-art-2026-11-27/generated/nezznar-the-black-spider.json"
+    },
+    {
+      "slug": "nezznar-the-spider",
+      "name": "Nezznar the Spider",
+      "filename": "nezznar-the-spider.webp",
+      "entityIds": [
+        "pabtso:monster:nezznar-the-spider"
+      ],
+      "generator": "built-in image_gen",
+      "source": "/Users/mikebastarache/.codex/generated_images/01a20a51-d688-7aa2-b053-75824e0d488c/exec-e8d167dd-f847-41c9-9091-933b7dfca2b7.png",
+      "dimensions": [
+        280,
+        480
+      ],
+      "transparentBackground": true,
+      "sha256": "e07265e7b2fa08a73e0123b2f089cda4d13da8c496f7ae202ab843cec8af9302",
+      "promptRecord": "/Users/mikebastarache/htdocs/dnd_character_builder/tmp/dnd-monster-art-2026-11-27/generated/nezznar-the-spider.json"
+    },
+    {
+      "slug": "nian",
+      "name": "Nian",
+      "filename": "nian.webp",
+      "entityIds": [
+        "myth:monster:nian"
+      ],
+      "generator": "built-in image_gen",
+      "source": "/Users/mikebastarache/.codex/generated_images/01a20a51-d688-7aa2-b053-75824e0d488c/exec-e47dc4f9-1533-485f-9d1b-56ae0fe5dc65.png",
+      "dimensions": [
+        280,
+        480
+      ],
+      "transparentBackground": true,
+      "sha256": "74e871088adfd80a5e218ecdd57322152238261826d7789c55077bcde0f99206",
+      "promptRecord": "/Users/mikebastarache/htdocs/dnd_character_builder/tmp/dnd-monster-art-2026-11-27/generated/nian.json"
+    },
+    {
+      "slug": "nidhogg",
+      "name": "Nidhogg",
+      "filename": "nidhogg.webp",
+      "entityIds": [
+        "myth:monster:nidhogg"
+      ],
+      "generator": "built-in image_gen",
+      "source": "/Users/mikebastarache/.codex/generated_images/01a20a51-d688-7aa2-b053-75824e0d488c/exec-2100dda2-628c-4331-b93a-6fa92351070a.png",
+      "dimensions": [
+        280,
+        480
+      ],
+      "transparentBackground": true,
+      "sha256": "5db861d026ba8a5baae93036f87c3d10e0b5f9c5e2c6014be0d6e8d532ef9b8e",
+      "promptRecord": "/Users/mikebastarache/htdocs/dnd_character_builder/tmp/dnd-monster-art-2026-11-27/generated/nidhogg.json"
+    },
+    {
+      "slug": "night-blade",
+      "name": "Night Blade",
+      "filename": "night-blade.webp",
+      "entityIds": [
+        "bgdia:monster:night-blade"
+      ],
+      "generator": "built-in image_gen",
+      "source": "/Users/mikebastarache/.codex/generated_images/01a20a51-d688-7aa2-b053-75824e0d488c/exec-f066b651-3dad-4ffc-9ada-83d7bd5bcbb1.png",
+      "dimensions": [
+        280,
+        480
+      ],
+      "transparentBackground": true,
+      "sha256": "48ea34dbcf4bcf4ec79c58410874d48b7b798a0a13a06aa381ac5223f753b329",
+      "promptRecord": "/Users/mikebastarache/htdocs/dnd_character_builder/tmp/dnd-monster-art-2026-11-27/generated/night-blade.json"
+    },
+    {
+      "slug": "night-scavver",
+      "name": "Night Scavver",
+      "filename": "night-scavver.webp",
+      "entityIds": [
+        "bam:monster:night-scavver",
+        "veor:monster:night-scavver"
+      ],
+      "generator": "built-in image_gen",
+      "source": "/Users/mikebastarache/.codex/generated_images/01a20a51-d688-7aa2-b053-75824e0d488c/exec-135d5843-7e1a-415e-b5af-ddff67d0c481.png",
+      "dimensions": [
+        280,
+        480
+      ],
+      "transparentBackground": true,
+      "sha256": "29050740f3863d0ad3e5213f52d102f968e5e41f98808fed5a9fdb7d056d2dda",
+      "promptRecord": "/Users/mikebastarache/htdocs/dnd_character_builder/tmp/dnd-monster-art-2026-11-27/generated/night-scavver.json"
+    },
+    {
+      "slug": "nightmare-shepherd",
+      "name": "Nightmare Shepherd",
+      "filename": "nightmare-shepherd.webp",
+      "entityIds": [
+        "mot:monster:nightmare-shepherd"
+      ],
+      "generator": "built-in image_gen",
+      "source": "/Users/mikebastarache/.codex/generated_images/01a20a51-d688-7aa2-b053-75824e0d488c/exec-32cc8455-198b-40c2-8ff2-f89010ee0e9d.png",
+      "dimensions": [
+        280,
+        480
+      ],
+      "transparentBackground": true,
+      "sha256": "9385e54299e3b1c6f9149538d51d91187d3acb7e00ddda3848a38bfea57a263b",
+      "promptRecord": "/Users/mikebastarache/htdocs/dnd_character_builder/tmp/dnd-monster-art-2026-11-27/generated/nightmare-shepherd.json"
+    },
+    {
+      "slug": "nightwalker",
+      "name": "Nightwalker",
+      "filename": "nightwalker.webp",
+      "entityIds": [
+        "mpmm:monster:nightwalker",
+        "mtof:monster:nightwalker"
+      ],
+      "generator": "built-in image_gen",
+      "source": "/Users/mikebastarache/.codex/generated_images/01a20a51-d688-7aa2-b053-75824e0d488c/exec-9063ed96-195f-4629-b50a-a503eca0f1da.png",
+      "dimensions": [
+        280,
+        480
+      ],
+      "transparentBackground": true,
+      "sha256": "97f73ee18f7449be153eda08a55a66696cdf18d1976c2eb6294aaf89219afdd8",
+      "promptRecord": "/Users/mikebastarache/htdocs/dnd_character_builder/tmp/dnd-monster-art-2026-11-27/generated/nightwalker.json"
+    },
+    {
+      "slug": "nilbog",
+      "name": "Nilbog",
+      "filename": "nilbog.webp",
+      "entityIds": [
+        "mpmm:monster:nilbog",
+        "vgtm:monster:nilbog"
+      ],
+      "generator": "built-in image_gen",
+      "source": "/Users/mikebastarache/.codex/generated_images/01a20a51-d688-7aa2-b053-75824e0d488c/exec-33eaa45e-2af2-4531-838f-47af160e67e0.png",
+      "dimensions": [
+        280,
+        480
+      ],
+      "transparentBackground": true,
+      "sha256": "bb4073a7d3f3857df9718442e236406cbbdbfd9fb5840c4622e3d929b87b933f",
+      "promptRecord": "/Users/mikebastarache/htdocs/dnd_character_builder/tmp/dnd-monster-art-2026-11-27/generated/nilbog.json"
+    },
+    {
+      "slug": "nimblewright",
+      "name": "Nimblewright",
+      "filename": "nimblewright.webp",
+      "entityIds": [
+        "wdh:monster:nimblewright"
+      ],
+      "generator": "built-in image_gen",
+      "source": "/Users/mikebastarache/.codex/generated_images/01a20a51-d688-7aa2-b053-75824e0d488c/exec-eb387e48-7b65-4755-8035-c740cf1bc45b.png",
+      "dimensions": [
+        280,
+        480
+      ],
+      "transparentBackground": true,
+      "sha256": "5a13be1619def3efcc672c17711f1971705b9517f50fa88e40cc158fcfa8c140",
+      "promptRecord": "/Users/mikebastarache/htdocs/dnd_character_builder/tmp/dnd-monster-art-2026-11-27/generated/nimblewright.json"
+    },
+    {
+      "slug": "nimira",
+      "name": "Nimira",
+      "filename": "nimira.webp",
+      "entityIds": [
+        "tftyp:monster:nimira"
+      ],
+      "generator": "built-in image_gen",
+      "source": "/Users/mikebastarache/.codex/generated_images/01a20a51-d688-7aa2-b053-75824e0d488c/exec-7a888c96-33dc-4235-9e7c-2cde9e70a16b.png",
+      "dimensions": [
+        280,
+        480
+      ],
+      "transparentBackground": true,
+      "sha256": "cf4caefbca91634a531dd1770c67c03da021152cf5e0c01dd95e8dbcb24ec23c",
+      "promptRecord": "/Users/mikebastarache/htdocs/dnd_character_builder/tmp/dnd-monster-art-2026-11-27/generated/nimira.json"
+    },
+    {
+      "slug": "nine-fingers-keene",
+      "name": "Nine-Fingers Keene",
+      "filename": "nine-fingers-keene.webp",
+      "entityIds": [
+        "bgdia:monster:nine-fingers-keene"
+      ],
+      "generator": "built-in image_gen",
+      "source": "/Users/mikebastarache/.codex/generated_images/01a20a51-d688-7aa2-b053-75824e0d488c/exec-b0fe7de9-9f3a-4b02-8ad8-b7f5f6f0d4ce.png",
+      "dimensions": [
+        280,
+        480
+      ],
+      "transparentBackground": true,
+      "sha256": "f770f7935d0578ab37aa34256946330be2dd2ec0e7dd32a820742c312e5fbae2",
+      "promptRecord": "/Users/mikebastarache/htdocs/dnd_character_builder/tmp/dnd-monster-art-2026-11-27/generated/nine-fingers-keene.json"
+    },
+    {
+      "slug": "nine-tailed-kitsune",
+      "name": "Nine-Tailed Kitsune",
+      "filename": "nine-tailed-kitsune.webp",
+      "entityIds": [
+        "myth:monster:nine-tailed-kitsune"
+      ],
+      "generator": "built-in image_gen",
+      "source": "/Users/mikebastarache/.codex/generated_images/01a20a51-d688-7aa2-b053-75824e0d488c/exec-5131c822-e58b-49f4-a91d-95e03515191f.png",
+      "dimensions": [
+        280,
+        480
+      ],
+      "transparentBackground": true,
+      "sha256": "152a05eb81f5219dd65c626ba994d6a8214980b5dff455a90bf5bf3cf32b8ad6",
+      "promptRecord": "/Users/mikebastarache/htdocs/dnd_character_builder/tmp/dnd-monster-art-2026-11-27/generated/nine-tailed-kitsune.json"
+    },
+    {
+      "slug": "ninki-nanka",
+      "name": "Ninki Nanka",
+      "filename": "ninki-nanka.webp",
+      "entityIds": [
+        "myth:monster:ninki-nanka"
+      ],
+      "generator": "built-in image_gen",
+      "source": "/Users/mikebastarache/.codex/generated_images/01a20a51-d688-7aa2-b053-75824e0d488c/exec-2e5dbd54-7484-4c27-a9fb-308efceb46e3.png",
+      "dimensions": [
+        280,
+        480
+      ],
+      "transparentBackground": true,
+      "sha256": "fda1b419a5752c5d726c9a744bd219c8f60721ed938249d7a2a77755ebfd7a0d",
+      "promptRecord": "/Users/mikebastarache/htdocs/dnd_character_builder/tmp/dnd-monster-art-2026-11-27/generated/ninki-nanka.json"
+    },
+    {
+      "slug": "nintra-siotta",
+      "name": "Nintra Siotta",
+      "filename": "nintra-siotta.webp",
+      "entityIds": [
+        "cm:monster:nintra-siotta"
+      ],
+      "generator": "built-in image_gen",
+      "source": "/Users/mikebastarache/.codex/generated_images/01a20a51-d688-7aa2-b053-75824e0d488c/exec-f65f0e8d-73d4-4ec3-bbcd-8ff420b94f91.png",
+      "dimensions": [
+        280,
+        480
+      ],
+      "transparentBackground": true,
+      "sha256": "000e1d39fcadd51d3d952ca5b0a5ba702fffa20e6ee19453e120c1ffde4afe6e",
+      "promptRecord": "/Users/mikebastarache/htdocs/dnd_character_builder/tmp/dnd-monster-art-2026-11-27/generated/nintra-siotta.json"
     },
     {
       "slug": "nothic",
