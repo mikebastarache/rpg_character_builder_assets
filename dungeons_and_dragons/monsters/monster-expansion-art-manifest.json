@@ -1,8 +1,8 @@
 {
   "generator": "built-in image_gen",
   "requestedUnique": 2036,
-  "completed": 1411,
-  "remaining": 625,
+  "completed": 1424,
+  "remaining": 612,
   "completedCore": 116,
   "requestedCore": 116,
   "images": [
@@ -20323,6 +20323,40 @@
       "promptRecord": "/Users/mikebastarache/htdocs/dnd_character_builder/tmp/dnd-monster-art-2026-11-27/generated/monstrous-peryton.json"
     },
     {
+      "slug": "moonlight-guardian",
+      "name": "Moonlight Guardian",
+      "filename": "moonlight-guardian.webp",
+      "entityIds": [
+        "veor:monster:moonlight-guardian"
+      ],
+      "generator": "built-in image_gen",
+      "source": "/Users/mikebastarache/.codex/generated_images/01a20a51-d688-7aa2-b053-75824e0d488c/exec-96e5d5bc-a052-4fc1-9651-28c3bdc3f241.png",
+      "dimensions": [
+        280,
+        480
+      ],
+      "transparentBackground": true,
+      "sha256": "73d88fa8eaefcae45a882f455e723188dbe9825eda8c9fffecb2c5a15e49450c",
+      "promptRecord": "/Users/mikebastarache/htdocs/dnd_character_builder/tmp/dnd-monster-art-2026-11-27/generated/moonlight-guardian.json"
+    },
+    {
+      "slug": "moonstone-dragon-wyrmling",
+      "name": "Moonstone Dragon Wyrmling",
+      "filename": "moonstone-dragon-wyrmling.webp",
+      "entityIds": [
+        "ftod:monster:moonstone-dragon-wyrmling"
+      ],
+      "generator": "built-in image_gen",
+      "source": "/Users/mikebastarache/.codex/generated_images/01a20a51-d688-7aa2-b053-75824e0d488c/exec-cf376d09-9a25-46f9-8ca7-7871d94c9da5.png",
+      "dimensions": [
+        280,
+        480
+      ],
+      "transparentBackground": true,
+      "sha256": "40731406286f924a84c7c9b13dbfb22aa93de25bd3a3891f59d6a2d5b5f4863f",
+      "promptRecord": "/Users/mikebastarache/htdocs/dnd_character_builder/tmp/dnd-monster-art-2026-11-27/generated/moonstone-dragon-wyrmling.json"
+    },
+    {
       "slug": "moorbounder",
       "name": "Moorbounder",
       "filename": "moorbounder.webp",
@@ -20340,6 +20374,23 @@
       "promptRecord": "/Users/mikebastarache/htdocs/dnd_character_builder/tmp/dnd-monster-art-2026-11-27/generated/moorbounder.json"
     },
     {
+      "slug": "moose",
+      "name": "Moose",
+      "filename": "moose.webp",
+      "entityIds": [
+        "rotss-cb:monster:moose"
+      ],
+      "generator": "built-in image_gen",
+      "source": "/Users/mikebastarache/.codex/generated_images/01a20a51-d688-7aa2-b053-75824e0d488c/exec-d961a0ad-d2d4-45d6-95db-3685eb52de5a.png",
+      "dimensions": [
+        280,
+        480
+      ],
+      "transparentBackground": true,
+      "sha256": "9d4891f21db60e97df420241360fb6dabd36ef39d6359db90ed77f4cb9a0eafa",
+      "promptRecord": "/Users/mikebastarache/htdocs/dnd_character_builder/tmp/dnd-monster-art-2026-11-27/generated/moose.json"
+    },
+    {
       "slug": "mordakhesh",
       "name": "Mordakhesh",
       "filename": "mordakhesh.webp",
@@ -20355,6 +20406,178 @@
       "transparentBackground": true,
       "sha256": "655e29bd964b28c9f35833f271a09be7862d3fff470f9d3e0f348657cd5745bd",
       "promptRecord": "/Users/mikebastarache/htdocs/dnd_character_builder/tmp/dnd-monster-art-2026-11-27/generated/mordakhesh.json"
+    },
+    {
+      "slug": "morkoth",
+      "name": "Morkoth",
+      "filename": "morkoth.webp",
+      "entityIds": [
+        "mpmm:monster:morkoth",
+        "vgtm:monster:morkoth"
+      ],
+      "generator": "built-in image_gen",
+      "source": "/Users/mikebastarache/.codex/generated_images/01a20a51-d688-7aa2-b053-75824e0d488c/exec-b0680910-af1d-4b6c-9f32-6c6dc9421ba4.png",
+      "dimensions": [
+        280,
+        480
+      ],
+      "transparentBackground": true,
+      "sha256": "bf069822eb9071709345582abdb78d23adf85b877e8ba84bef9cf2f1a1976d72",
+      "promptRecord": "/Users/mikebastarache/htdocs/dnd_character_builder/tmp/dnd-monster-art-2026-11-27/generated/morkoth.json"
+    },
+    {
+      "slug": "mormesk-the-wraith",
+      "name": "Mormesk the Wraith",
+      "filename": "mormesk-the-wraith.webp",
+      "entityIds": [
+        "lmop:monster:mormesk-the-wraith"
+      ],
+      "generator": "built-in image_gen",
+      "source": "/Users/mikebastarache/.codex/generated_images/01a20a51-d688-7aa2-b053-75824e0d488c/exec-fd6f2dda-2ff2-40de-9223-80362e0c5fcd.png",
+      "dimensions": [
+        280,
+        480
+      ],
+      "transparentBackground": true,
+      "sha256": "ce9f31660c1eea8b1c1de9f462dc95516a4b8c74ee08cf1e8f96d466b6d71671",
+      "promptRecord": "/Users/mikebastarache/htdocs/dnd_character_builder/tmp/dnd-monster-art-2026-11-27/generated/mormesk-the-wraith.json"
+    },
+    {
+      "slug": "morte",
+      "name": "Morte",
+      "filename": "morte.webp",
+      "entityIds": [
+        "tfw:monster:morte"
+      ],
+      "generator": "built-in image_gen",
+      "source": "/Users/mikebastarache/.codex/generated_images/01a20a51-d688-7aa2-b053-75824e0d488c/exec-4f4fed27-95b1-4eb6-9cc4-d0e53fcc9521.png",
+      "dimensions": [
+        280,
+        480
+      ],
+      "transparentBackground": true,
+      "sha256": "ba8e3aae08f373b0e2545d8baeaf6818b0d74caa419d9e19f0cfb9e1467ac78f",
+      "promptRecord": "/Users/mikebastarache/htdocs/dnd_character_builder/tmp/dnd-monster-art-2026-11-27/generated/morte.json"
+    },
+    {
+      "slug": "mortlock-vanthampur",
+      "name": "Mortlock Vanthampur",
+      "filename": "mortlock-vanthampur.webp",
+      "entityIds": [
+        "bgdia:monster:mortlock-vanthampur"
+      ],
+      "generator": "built-in image_gen",
+      "source": "/Users/mikebastarache/.codex/generated_images/01a20a51-d688-7aa2-b053-75824e0d488c/exec-932c6f05-0e8a-4443-980b-566e4f9d85a4.png",
+      "dimensions": [
+        280,
+        480
+      ],
+      "transparentBackground": true,
+      "sha256": "84f745e1cf7808eb7bf40d001650d938c0f0330d993324d1108d69b0e51b47e2",
+      "promptRecord": "/Users/mikebastarache/htdocs/dnd_character_builder/tmp/dnd-monster-art-2026-11-27/generated/mortlock-vanthampur.json"
+    },
+    {
+      "slug": "mountain-bear",
+      "name": "Mountain Bear",
+      "filename": "mountain-bear.webp",
+      "entityIds": [
+        "rotss-cb:monster:mountain-bear"
+      ],
+      "generator": "built-in image_gen",
+      "source": "/Users/mikebastarache/.codex/generated_images/01a20a51-d688-7aa2-b053-75824e0d488c/exec-261f2f3c-6986-4dea-8fea-05f533a3b67a.png",
+      "dimensions": [
+        280,
+        480
+      ],
+      "transparentBackground": true,
+      "sha256": "adf27fb6a04b06d998c4b9f8a934c8fb82f40d1cd21490b3b9a37261d7cbabe9",
+      "promptRecord": "/Users/mikebastarache/htdocs/dnd_character_builder/tmp/dnd-monster-art-2026-11-27/generated/mountain-bear.json"
+    },
+    {
+      "slug": "mountain-goat",
+      "name": "Mountain Goat",
+      "filename": "mountain-goat.webp",
+      "entityIds": [
+        "idrotf:monster:mountain-goat"
+      ],
+      "generator": "built-in image_gen",
+      "source": "/Users/mikebastarache/.codex/generated_images/01a20a51-d688-7aa2-b053-75824e0d488c/exec-bc1de651-23fe-4015-bd92-2fec769b0e4e.png",
+      "dimensions": [
+        280,
+        480
+      ],
+      "transparentBackground": true,
+      "sha256": "bac4b14b6f7b2b218865a716e2392df542f49ac62cdd3601741ac7e889ea6566",
+      "promptRecord": "/Users/mikebastarache/htdocs/dnd_character_builder/tmp/dnd-monster-art-2026-11-27/generated/mountain-goat.json"
+    },
+    {
+      "slug": "mountain-troll",
+      "name": "Mountain Troll",
+      "filename": "mountain-troll.webp",
+      "entityIds": [
+        "myth:monster:mountain-troll"
+      ],
+      "generator": "built-in image_gen",
+      "source": "/Users/mikebastarache/.codex/generated_images/01a20a51-d688-7aa2-b053-75824e0d488c/exec-6fd986d9-c3dd-4dd1-88a0-5291ceb97197.png",
+      "dimensions": [
+        280,
+        480
+      ],
+      "transparentBackground": true,
+      "sha256": "de1f12bf4256f689d165236b82d336b41f433a869c4698eca07c4f2a3b0aec20",
+      "promptRecord": "/Users/mikebastarache/htdocs/dnd_character_builder/tmp/dnd-monster-art-2026-11-27/generated/mountain-troll.json"
+    },
+    {
+      "slug": "mouth-of-grolantor",
+      "name": "Mouth of Grolantor",
+      "filename": "mouth-of-grolantor.webp",
+      "entityIds": [
+        "mpmm:monster:mouth-of-grolantor",
+        "vgtm:monster:mouth-of-grolantor"
+      ],
+      "generator": "built-in image_gen",
+      "source": "/Users/mikebastarache/.codex/generated_images/01a20a51-d688-7aa2-b053-75824e0d488c/exec-3687a008-c28b-492c-a7ad-f9b1a40545b2.png",
+      "dimensions": [
+        280,
+        480
+      ],
+      "transparentBackground": true,
+      "sha256": "8f2066094e92343433b931b9505db92bd64c6cac7a894d5ef8f3109d0f2c068c",
+      "promptRecord": "/Users/mikebastarache/htdocs/dnd_character_builder/tmp/dnd-monster-art-2026-11-27/generated/mouth-of-grolantor.json"
+    },
+    {
+      "slug": "mr-dory",
+      "name": "Mr. Dory",
+      "filename": "mr-dory.webp",
+      "entityIds": [
+        "gos:monster:mr-dory"
+      ],
+      "generator": "built-in image_gen",
+      "source": "/Users/mikebastarache/.codex/generated_images/01a20a51-d688-7aa2-b053-75824e0d488c/exec-e4c2c285-a8cd-4948-8aa9-83deb06e2adb.png",
+      "dimensions": [
+        280,
+        480
+      ],
+      "transparentBackground": true,
+      "sha256": "56069158a6d0738fdabccaada31c0728199aad530fd9ed3028782fc77c963a1f",
+      "promptRecord": "/Users/mikebastarache/htdocs/dnd_character_builder/tmp/dnd-monster-art-2026-11-27/generated/mr-dory.json"
+    },
+    {
+      "slug": "mud-hulk",
+      "name": "Mud Hulk",
+      "filename": "mud-hulk.webp",
+      "entityIds": [
+        "bgg:monster:mud-hulk"
+      ],
+      "generator": "built-in image_gen",
+      "source": "/Users/mikebastarache/.codex/generated_images/01a20a51-d688-7aa2-b053-75824e0d488c/exec-ae514f82-f5f8-49b9-889e-1d2071c6883f.png",
+      "dimensions": [
+        280,
+        480
+      ],
+      "transparentBackground": true,
+      "sha256": "9a78a34f1908d313ff0628f4f0af3f8750b920886530a0f6df9b3b030145cd30",
+      "promptRecord": "/Users/mikebastarache/htdocs/dnd_character_builder/tmp/dnd-monster-art-2026-11-27/generated/mud-hulk.json"
     },
     {
       "slug": "mud-mephit",
